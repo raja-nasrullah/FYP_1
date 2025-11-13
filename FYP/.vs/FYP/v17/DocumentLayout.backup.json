@@ -1,0 +1,34 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\FYP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DAFE89A9-A676-4634-8987-88FA2B7A8C48}|C:\\Users\\pc\\Downloads\\BlazorApp1\\BlazorApp1\\BlazorApp1\\BlazorApp1.csproj|c:\\users\\pc\\downloads\\blazorapp1\\blazorapp1\\blazorapp1\\components\\pages\\profile.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Profile.razor",
+              "DocumentMoniker": "C:\\Users\\pc\\Downloads\\BlazorApp1\\BlazorApp1\\BlazorApp1\\Components\\Pages\\Profile.razor",
+              "ToolTip": "C:\\Users\\pc\\Downloads\\BlazorApp1\\BlazorApp1\\BlazorApp1\\Components\\Pages\\Profile.razor",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAEwHYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-11T11:36:38.814Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
